@@ -1,0 +1,33 @@
+{
+  "id": "ubooquity",
+  "recipe": "ubooquity-v1",
+  "version": "3.1.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-ubooquity#readme",
+  "official": "https://vaemendis.net/ubooquity/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Ubooquity",
+      "auth": "Vaemendis and LinuxServer.io",
+      "descript": "Serve a local ebook and comic collection from your NAS.",
+      "important": "Use port 19205 to browse. Set the admin password at port 19206 on a trusted network.",
+      "release_note": "Initial TOS package for Ubooquity 3.1.0."
+    },
+    "zh-cn": {
+      "name": "Ubooquity",
+      "auth": "Vaemendis 与 LinuxServer.io",
+      "descript": "通过 NAS 浏览本地电子书和漫画收藏。",
+      "important": "通过 19205 端口浏览，在可信网络通过 19206 端口设置管理密码。",
+      "release_note": "首次发布 Ubooquity 3.1.0 的 TOS 安装包。"
+    },
+    "zh-hk": {
+      "name": "Ubooquity",
+      "auth": "Vaemendis 與 LinuxServer.io",
+      "descript": "透過 NAS 瀏覽本機電子書和漫畫收藏。",
+      "important": "透過 19205 連接埠瀏覽，並於可信網絡使用 19206 連接埠設定管理密碼。",
+      "release_note": "首次發佈 Ubooquity 3.1.0 的 TOS 安裝套件。"
+    }
+  }
+}
